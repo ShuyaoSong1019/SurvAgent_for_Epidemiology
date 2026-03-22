@@ -1,0 +1,326 @@
+[
+  {
+    "patient_id": "P001",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CXCL8, IL6, STAT3\n启发式相关度：-0.17\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CXCL8, IL6, STAT3。\n该功能模块平均表达 1.67，标准差 0.05，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.17。\n- CXCL8: Unknown；关联方向：Unknown。\n- IL6: promotes inflammation-related chronic disease progression；关联方向：cardiometabolic and renal inflammation。\n- STAT3: Unknown；关联方向：Unknown。\n\n【Metabolic_Regulation】\n候选预后基因：ADIPOQ, GCK, IRS1\n启发式相关度：-0.27\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：ADIPOQ, GCK, IRS1。\n该功能模块平均表达 1.02，标准差 0.12，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.27。\n- ADIPOQ: Unknown；关联方向：Unknown。\n- GCK: Unknown；关联方向：Unknown。\n- IRS1: Unknown；关联方向：Unknown。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：COL1A1, FN1, TIMP1\n启发式相关度：-0.25\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：COL1A1, FN1, TIMP1。\n该功能模块平均表达 1.14，标准差 0.22，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.25。\n- COL1A1: Unknown；关联方向：Unknown。\n- FN1: Unknown；关联方向：Unknown。\n- TIMP1: Unknown；关联方向：Unknown。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：ICAM1, NOS3, VCAM1\n启发式相关度：-0.19\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：ICAM1, NOS3, VCAM1。\n该功能模块平均表达 1.53，标准差 0.26，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.19。\n- ICAM1: Unknown；关联方向：Unknown。\n- NOS3: supports endothelial nitric oxide bioavailability；关联方向：vascular dysfunction and hypertension。\n- VCAM1: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：GPX1, NFE2L2, NOX4\n启发式相关度：-0.24\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：GPX1, NFE2L2, NOX4。\n该功能模块平均表达 1.20，标准差 0.11，平均异常/CNV 比例 0.33。\n该模块与预后方向的启发式相关度为 -0.24。\n- GPX1: Unknown；关联方向：Unknown。\n- NFE2L2: coordinates oxidative stress responses；关联方向：oxidative injury in chronic disease。\n- NOX4: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：AGT, IL1B, TGFB2\n启发式相关度：-0.09\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：AGT, IL1B, TGFB2。\n该功能模块平均表达 2.25，标准差 0.11，平均异常/CNV 比例 0.39。\n该模块与预后方向的启发式相关度为 -0.09。\n- AGT: Unknown；关联方向：Unknown。\n- IL1B: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "CVD 场景；年龄 48 岁；BMI 22.8；SBP 147 mmHg；HbA1c 4.3%；eGFR 70；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高",
+    "survival_time": 44.43,
+    "prediction": 42.1836,
+    "reasoning_steps": [
+      "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：CVD 场景；年龄 48 岁；BMI 22.8；SBP 147 mmHg；HbA1c 4.3%；eGFR 70；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：CVD 场景；年龄 48 岁；BMI 22.8；SBP 147 mmHg；HbA1c 4.3%；eGFR 70；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P001",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CXCL8, IL6, STAT3\n启发式相关度：-0.17\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CXCL8, IL6, STAT3。\n该功能模块平均表达 1.67，标准差 0.05，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.17。\n- CXCL8: Unknown；关联方向：Unknown。\n- IL6: promotes inflammation-related chronic disease progression；关联方向：cardiometabolic and renal inflammation。\n- STAT3: Unknown；关联方向：Unknown。\n\n【Metabolic_Regulation】\n候选预后基因：ADIPOQ, GCK, IRS1\n启发式相关度：-0.27\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：ADIPOQ, GCK, IRS1。\n该功能模块平均表达 1.02，标准差 0.12，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.27。\n- ADIPOQ: Unknown；关联方向：Unknown。\n- GCK: Unknown；关联方向：Unknown。\n- IRS1: Unknown；关联方向：Unknown。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：COL1A1, FN1, TIMP1\n启发式相关度：-0.25\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：COL1A1, FN1, TIMP1。\n该功能模块平均表达 1.14，标准差 0.22，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.25。\n- COL1A1: Unknown；关联方向：Unknown。\n- FN1: Unknown；关联方向：Unknown。\n- TIMP1: Unknown；关联方向：Unknown。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：ICAM1, NOS3, VCAM1\n启发式相关度：-0.19\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：ICAM1, NOS3, VCAM1。\n该功能模块平均表达 1.53，标准差 0.26，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.19。\n- ICAM1: Unknown；关联方向：Unknown。\n- NOS3: supports endothelial nitric oxide bioavailability；关联方向：vascular dysfunction and hypertension。\n- VCAM1: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：GPX1, NFE2L2, NOX4\n启发式相关度：-0.24\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：GPX1, NFE2L2, NOX4。\n该功能模块平均表达 1.20，标准差 0.11，平均异常/CNV 比例 0.33。\n该模块与预后方向的启发式相关度为 -0.24。\n- GPX1: Unknown；关联方向：Unknown。\n- NFE2L2: coordinates oxidative stress responses；关联方向：oxidative injury in chronic disease。\n- NOX4: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：AGT, IL1B, TGFB2\n启发式相关度：-0.09\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：AGT, IL1B, TGFB2。\n该功能模块平均表达 2.25，标准差 0.11，平均异常/CNV 比例 0.39。\n该模块与预后方向的启发式相关度为 -0.09。\n- AGT: Unknown；关联方向：Unknown。\n- IL1B: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "CVD 场景；年龄 48 岁；BMI 22.8；SBP 147 mmHg；HbA1c 4.3%；eGFR 70；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高",
+    "survival_time": 44.43,
+    "prediction": 42.1836,
+    "reasoning_steps": [
+      "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：CVD 场景；年龄 48 岁；BMI 22.8；SBP 147 mmHg；HbA1c 4.3%；eGFR 70；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：CVD 场景；年龄 48 岁；BMI 22.8；SBP 147 mmHg；HbA1c 4.3%；eGFR 70；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P002",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CXCL8, IL6, NFKB1\n启发式相关度：-0.27\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CXCL8, IL6, NFKB1。\n该功能模块平均表达 1.55，标准差 0.13，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.27。\n- CXCL8: Unknown；关联方向：Unknown。\n- IL6: promotes inflammation-related chronic disease progression；关联方向：cardiometabolic and renal inflammation。\n- NFKB1: Unknown；关联方向：Unknown。\n\n【Metabolic_Regulation】\n候选预后基因：ADIPOQ, AKT2, PPARG\n启发式相关度：-0.26\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：ADIPOQ, AKT2, PPARG。\n该功能模块平均表达 1.60，标准差 0.26，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.26。\n- ADIPOQ: Unknown；关联方向：Unknown。\n- AKT2: Unknown；关联方向：Unknown。\n- PPARG: modulates lipid and glucose metabolism；关联方向：type 2 diabetes and obesity-related risk。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：FN1, TGFB1, TIMP1\n启发式相关度：-0.32\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：FN1, TGFB1, TIMP1。\n该功能模块平均表达 1.20，标准差 0.09，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.32。\n- FN1: Unknown；关联方向：Unknown。\n- TGFB1: promotes fibrosis and extracellular matrix remodeling；关联方向：renal fibrosis and cardiovascular remodeling。\n- TIMP1: Unknown；关联方向：Unknown。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：EDN1, NOS3, VEGFA\n启发式相关度：-0.28\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：EDN1, NOS3, VEGFA。\n该功能模块平均表达 1.50，标准差 0.12，平均异常/CNV 比例 0.44。\n该模块与预后方向的启发式相关度为 -0.28。\n- EDN1: Unknown；关联方向：Unknown。\n- NOS3: supports endothelial nitric oxide bioavailability；关联方向：vascular dysfunction and hypertension。\n- VEGFA: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：GPX1, HMOX1, NFE2L2\n启发式相关度：-0.32\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：GPX1, HMOX1, NFE2L2。\n该功能模块平均表达 1.20，标准差 0.12，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.32。\n- GPX1: Unknown；关联方向：Unknown。\n- HMOX1: Unknown；关联方向：Unknown。\n- NFE2L2: coordinates oxidative stress responses；关联方向：oxidative injury in chronic disease。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：ACE, IL1B, TGFB2\n启发式相关度：-0.26\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：ACE, IL1B, TGFB2。\n该功能模块平均表达 1.58，标准差 0.22，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.26。\n- ACE: modulates renin-angiotensin activity；关联方向：hypertension, CKD and heart failure risk。\n- IL1B: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "T2D 场景；年龄 61 岁；BMI 26.1；SBP 135 mmHg；HbA1c 6.9%；eGFR 95；CRP 5.5；无吸烟史；共病 1 项；风险特征：HbA1c 升高、CRP 升高",
+    "survival_time": 48.38,
+    "prediction": 48.271,
+    "reasoning_steps": [
+      "步骤1：识别 T2D 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：T2D 场景；年龄 61 岁；BMI 26.1；SBP 135 mmHg；HbA1c 6.9%；eGFR 95；CRP 5.5；无吸烟史；共病 1 项；风险特征：HbA1c 升高、CRP 升高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 T2D 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：T2D 场景；年龄 61 岁；BMI 26.1；SBP 135 mmHg；HbA1c 6.9%；eGFR 95；CRP 5.5；无吸烟史；共病 1 项；风险特征：HbA1c 升高、CRP 升高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P003",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CRP, CXCL8, NFKB1\n启发式相关度：-0.16\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CRP, CXCL8, NFKB1。\n该功能模块平均表达 1.69，标准差 0.18，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.16。\n- CRP: Unknown；关联方向：Unknown。\n- CXCL8: Unknown；关联方向：Unknown。\n- NFKB1: Unknown；关联方向：Unknown。\n\n【Metabolic_Regulation】\n候选预后基因：ADIPOQ, AKT2, PPARG\n启发式相关度：-0.24\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：ADIPOQ, AKT2, PPARG。\n该功能模块平均表达 1.10，标准差 0.08，平均异常/CNV 比例 0.06。\n该模块与预后方向的启发式相关度为 -0.24。\n- ADIPOQ: Unknown；关联方向：Unknown。\n- AKT2: Unknown；关联方向：Unknown。\n- PPARG: modulates lipid and glucose metabolism；关联方向：type 2 diabetes and obesity-related risk。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：COL1A1, FN1, MMP9\n启发式相关度：-0.24\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：COL1A1, FN1, MMP9。\n该功能模块平均表达 1.10，标准差 0.32，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.24。\n- COL1A1: Unknown；关联方向：Unknown。\n- FN1: Unknown；关联方向：Unknown。\n- MMP9: Unknown；关联方向：Unknown。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：EDN1, NOS3, VCAM1\n启发式相关度：-0.17\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：EDN1, NOS3, VCAM1。\n该功能模块平均表达 1.65，标准差 0.08，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.17。\n- EDN1: Unknown；关联方向：Unknown。\n- NOS3: supports endothelial nitric oxide bioavailability；关联方向：vascular dysfunction and hypertension。\n- VCAM1: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：GPX1, NFE2L2, NOX4\n启发式相关度：-0.18\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：GPX1, NFE2L2, NOX4。\n该功能模块平均表达 1.55，标准差 0.07，平均异常/CNV 比例 0.33。\n该模块与预后方向的启发式相关度为 -0.18。\n- GPX1: Unknown；关联方向：Unknown。\n- NFE2L2: coordinates oxidative stress responses；关联方向：oxidative injury in chronic disease。\n- NOX4: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：AGT, IL1B, TGFB2\n启发式相关度：-0.12\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：AGT, IL1B, TGFB2。\n该功能模块平均表达 1.98，标准差 0.08，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.12。\n- AGT: Unknown；关联方向：Unknown。\n- IL1B: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "CKD 场景；年龄 52 岁；BMI 32.3；SBP 143 mmHg；HbA1c 5.7%；eGFR 72；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高",
+    "survival_time": 43.88,
+    "prediction": 41.8416,
+    "reasoning_steps": [
+      "步骤1：识别 CKD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：CKD 场景；年龄 52 岁；BMI 32.3；SBP 143 mmHg；HbA1c 5.7%；eGFR 72；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 CKD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：CKD 场景；年龄 52 岁；BMI 32.3；SBP 143 mmHg；HbA1c 5.7%；eGFR 72；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P004",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CRP, CXCL8, TNF\n启发式相关度：-0.32\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CRP, CXCL8, TNF。\n该功能模块平均表达 1.56，标准差 0.14，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.32。\n- CRP: Unknown；关联方向：Unknown。\n- CXCL8: Unknown；关联方向：Unknown。\n- TNF: drives inflammatory burden and endothelial dysfunction；关联方向：atherosclerosis, diabetes, CKD。\n\n【Metabolic_Regulation】\n候选预后基因：GCK, IRS1, SLC2A4\n启发式相关度：-0.33\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：GCK, IRS1, SLC2A4。\n该功能模块平均表达 1.45，标准差 0.19，平均异常/CNV 比例 0.06。\n该模块与预后方向的启发式相关度为 -0.33。\n- GCK: Unknown；关联方向：Unknown。\n- IRS1: Unknown；关联方向：Unknown。\n- SLC2A4: Unknown；关联方向：Unknown。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：CTGF, FN1, TIMP1\n启发式相关度：-0.39\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：CTGF, FN1, TIMP1。\n该功能模块平均表达 1.01，标准差 0.31，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.39。\n- CTGF: Unknown；关联方向：Unknown。\n- FN1: Unknown；关联方向：Unknown。\n- TIMP1: Unknown；关联方向：Unknown。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：ICAM1, KDR, VCAM1\n启发式相关度：-0.28\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：ICAM1, KDR, VCAM1。\n该功能模块平均表达 1.84，标准差 0.09，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.28。\n- ICAM1: Unknown；关联方向：Unknown。\n- KDR: Unknown；关联方向：Unknown。\n- VCAM1: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：NFE2L2, NOX4, SOD2\n启发式相关度：-0.35\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：NFE2L2, NOX4, SOD2。\n该功能模块平均表达 1.33，标准差 0.14，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.35。\n- NFE2L2: coordinates oxidative stress responses；关联方向：oxidative injury in chronic disease。\n- NOX4: Unknown；关联方向：Unknown。\n- SOD2: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：CCL2, IL1B, TGFB2\n启发式相关度：-0.36\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：CCL2, IL1B, TGFB2。\n该功能模块平均表达 1.23，标准差 0.07，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.36。\n- CCL2: Unknown；关联方向：Unknown。\n- IL1B: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "CVD 场景；年龄 54 岁；BMI 26.7；SBP 160 mmHg；HbA1c 6.1%；eGFR 91；CRP 3.6；无吸烟史；共病 1 项；风险特征：高血压",
+    "survival_time": 51.04,
+    "prediction": 52.698,
+    "reasoning_steps": [
+      "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：CVD 场景；年龄 54 岁；BMI 26.7；SBP 160 mmHg；HbA1c 6.1%；eGFR 91；CRP 3.6；无吸烟史；共病 1 项；风险特征：高血压。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：CVD 场景；年龄 54 岁；BMI 26.7；SBP 160 mmHg；HbA1c 6.1%；eGFR 91；CRP 3.6；无吸烟史；共病 1 项；风险特征：高血压。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P005",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CRP, CXCL8, IL6\n启发式相关度：-0.26\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CRP, CXCL8, IL6。\n该功能模块平均表达 1.49，标准差 0.23，平均异常/CNV 比例 0.28。\n该模块与预后方向的启发式相关度为 -0.26。\n- CRP: Unknown；关联方向：Unknown。\n- CXCL8: Unknown；关联方向：Unknown。\n- IL6: promotes inflammation-related chronic disease progression；关联方向：cardiometabolic and renal inflammation。\n\n【Metabolic_Regulation】\n候选预后基因：GCK, IRS1, PPARG\n启发式相关度：-0.22\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：GCK, IRS1, PPARG。\n该功能模块平均表达 1.75，标准差 0.10，平均异常/CNV 比例 0.28。\n该模块与预后方向的启发式相关度为 -0.22。\n- GCK: Unknown；关联方向：Unknown。\n- IRS1: Unknown；关联方向：Unknown。\n- PPARG: modulates lipid and glucose metabolism；关联方向：type 2 diabetes and obesity-related risk。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：COL1A1, MMP9, TGFB1\n启发式相关度：-0.31\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：COL1A1, MMP9, TGFB1。\n该功能模块平均表达 1.11，标准差 0.11，平均异常/CNV 比例 0.06。\n该模块与预后方向的启发式相关度为 -0.31。\n- COL1A1: Unknown；关联方向：Unknown。\n- MMP9: Unknown；关联方向：Unknown。\n- TGFB1: promotes fibrosis and extracellular matrix remodeling；关联方向：renal fibrosis and cardiovascular remodeling。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：KDR, NOS3, VEGFA\n启发式相关度：-0.29\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：KDR, NOS3, VEGFA。\n该功能模块平均表达 1.27，标准差 0.15，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.29。\n- KDR: Unknown；关联方向：Unknown。\n- NOS3: supports endothelial nitric oxide bioavailability；关联方向：vascular dysfunction and hypertension。\n- VEGFA: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：CAT, NFE2L2, SOD2\n启发式相关度：-0.27\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：CAT, NFE2L2, SOD2。\n该功能模块平均表达 1.46，标准差 0.12，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.27。\n- CAT: Unknown；关联方向：Unknown。\n- NFE2L2: coordinates oxidative stress responses；关联方向：oxidative injury in chronic disease。\n- SOD2: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：AGT, CCL2, REN\n启发式相关度：-0.26\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：AGT, CCL2, REN。\n该功能模块平均表达 1.52，标准差 0.10，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.26。\n- AGT: Unknown；关联方向：Unknown。\n- CCL2: Unknown；关联方向：Unknown。\n- REN: Unknown；关联方向：Unknown。",
+    "clinical_report": "T2D 场景；年龄 70 岁；BMI 27.4；SBP 129 mmHg；HbA1c 6.9%；eGFR 96；CRP 1.6；无吸烟史；共病 2 项；风险特征：HbA1c 升高",
+    "survival_time": 47.55,
+    "prediction": 46.97,
+    "reasoning_steps": [
+      "步骤1：识别 T2D 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：T2D 场景；年龄 70 岁；BMI 27.4；SBP 129 mmHg；HbA1c 6.9%；eGFR 96；CRP 1.6；无吸烟史；共病 2 项；风险特征：HbA1c 升高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 T2D 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：T2D 场景；年龄 70 岁；BMI 27.4；SBP 129 mmHg；HbA1c 6.9%；eGFR 96；CRP 1.6；无吸烟史；共病 2 项；风险特征：HbA1c 升高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P001",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CXCL8, IL6, STAT3\n启发式相关度：-0.17\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CXCL8, IL6, STAT3。\n该功能模块平均表达 1.67，标准差 0.05，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.17。\n- CXCL8: Unknown；关联方向：Unknown。\n- IL6: promotes inflammation-related chronic disease progression；关联方向：cardiometabolic and renal inflammation。\n- STAT3: Unknown；关联方向：Unknown。\n\n【Metabolic_Regulation】\n候选预后基因：ADIPOQ, GCK, IRS1\n启发式相关度：-0.27\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：ADIPOQ, GCK, IRS1。\n该功能模块平均表达 1.02，标准差 0.12，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.27。\n- ADIPOQ: Unknown；关联方向：Unknown。\n- GCK: Unknown；关联方向：Unknown。\n- IRS1: Unknown；关联方向：Unknown。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：COL1A1, FN1, TIMP1\n启发式相关度：-0.25\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：COL1A1, FN1, TIMP1。\n该功能模块平均表达 1.14，标准差 0.22，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.25。\n- COL1A1: Unknown；关联方向：Unknown。\n- FN1: Unknown；关联方向：Unknown。\n- TIMP1: Unknown；关联方向：Unknown。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：ICAM1, NOS3, VCAM1\n启发式相关度：-0.19\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：ICAM1, NOS3, VCAM1。\n该功能模块平均表达 1.53，标准差 0.26，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.19。\n- ICAM1: Unknown；关联方向：Unknown。\n- NOS3: supports endothelial nitric oxide bioavailability；关联方向：vascular dysfunction and hypertension。\n- VCAM1: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：GPX1, NFE2L2, NOX4\n启发式相关度：-0.24\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：GPX1, NFE2L2, NOX4。\n该功能模块平均表达 1.20，标准差 0.11，平均异常/CNV 比例 0.33。\n该模块与预后方向的启发式相关度为 -0.24。\n- GPX1: Unknown；关联方向：Unknown。\n- NFE2L2: coordinates oxidative stress responses；关联方向：oxidative injury in chronic disease。\n- NOX4: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：AGT, IL1B, TGFB2\n启发式相关度：-0.09\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：AGT, IL1B, TGFB2。\n该功能模块平均表达 2.25，标准差 0.11，平均异常/CNV 比例 0.39。\n该模块与预后方向的启发式相关度为 -0.09。\n- AGT: Unknown；关联方向：Unknown。\n- IL1B: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "CVD 场景；年龄 48 岁；BMI 22.8；SBP 147 mmHg；HbA1c 4.3%；eGFR 70；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高",
+    "survival_time": 44.43,
+    "prediction": 42.1836,
+    "reasoning_steps": [
+      "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：CVD 场景；年龄 48 岁；BMI 22.8；SBP 147 mmHg；HbA1c 4.3%；eGFR 70；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：CVD 场景；年龄 48 岁；BMI 22.8；SBP 147 mmHg；HbA1c 4.3%；eGFR 70；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P002",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CXCL8, IL6, NFKB1\n启发式相关度：-0.27\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CXCL8, IL6, NFKB1。\n该功能模块平均表达 1.55，标准差 0.13，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.27。\n- CXCL8: Unknown；关联方向：Unknown。\n- IL6: promotes inflammation-related chronic disease progression；关联方向：cardiometabolic and renal inflammation。\n- NFKB1: Unknown；关联方向：Unknown。\n\n【Metabolic_Regulation】\n候选预后基因：ADIPOQ, AKT2, PPARG\n启发式相关度：-0.26\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：ADIPOQ, AKT2, PPARG。\n该功能模块平均表达 1.60，标准差 0.26，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.26。\n- ADIPOQ: Unknown；关联方向：Unknown。\n- AKT2: Unknown；关联方向：Unknown。\n- PPARG: modulates lipid and glucose metabolism；关联方向：type 2 diabetes and obesity-related risk。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：FN1, TGFB1, TIMP1\n启发式相关度：-0.32\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：FN1, TGFB1, TIMP1。\n该功能模块平均表达 1.20，标准差 0.09，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.32。\n- FN1: Unknown；关联方向：Unknown。\n- TGFB1: promotes fibrosis and extracellular matrix remodeling；关联方向：renal fibrosis and cardiovascular remodeling。\n- TIMP1: Unknown；关联方向：Unknown。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：EDN1, NOS3, VEGFA\n启发式相关度：-0.28\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：EDN1, NOS3, VEGFA。\n该功能模块平均表达 1.50，标准差 0.12，平均异常/CNV 比例 0.44。\n该模块与预后方向的启发式相关度为 -0.28。\n- EDN1: Unknown；关联方向：Unknown。\n- NOS3: supports endothelial nitric oxide bioavailability；关联方向：vascular dysfunction and hypertension。\n- VEGFA: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：GPX1, HMOX1, NFE2L2\n启发式相关度：-0.32\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：GPX1, HMOX1, NFE2L2。\n该功能模块平均表达 1.20，标准差 0.12，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.32。\n- GPX1: Unknown；关联方向：Unknown。\n- HMOX1: Unknown；关联方向：Unknown。\n- NFE2L2: coordinates oxidative stress responses；关联方向：oxidative injury in chronic disease。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：ACE, IL1B, TGFB2\n启发式相关度：-0.26\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：ACE, IL1B, TGFB2。\n该功能模块平均表达 1.58，标准差 0.22，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.26。\n- ACE: modulates renin-angiotensin activity；关联方向：hypertension, CKD and heart failure risk。\n- IL1B: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "T2D 场景；年龄 61 岁；BMI 26.1；SBP 135 mmHg；HbA1c 6.9%；eGFR 95；CRP 5.5；无吸烟史；共病 1 项；风险特征：HbA1c 升高、CRP 升高",
+    "survival_time": 48.38,
+    "prediction": 48.271,
+    "reasoning_steps": [
+      "步骤1：识别 T2D 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：T2D 场景；年龄 61 岁；BMI 26.1；SBP 135 mmHg；HbA1c 6.9%；eGFR 95；CRP 5.5；无吸烟史；共病 1 项；风险特征：HbA1c 升高、CRP 升高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 T2D 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：T2D 场景；年龄 61 岁；BMI 26.1；SBP 135 mmHg；HbA1c 6.9%；eGFR 95；CRP 5.5；无吸烟史；共病 1 项；风险特征：HbA1c 升高、CRP 升高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P003",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CRP, CXCL8, NFKB1\n启发式相关度：-0.16\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CRP, CXCL8, NFKB1。\n该功能模块平均表达 1.69，标准差 0.18，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.16。\n- CRP: Unknown；关联方向：Unknown。\n- CXCL8: Unknown；关联方向：Unknown。\n- NFKB1: Unknown；关联方向：Unknown。\n\n【Metabolic_Regulation】\n候选预后基因：ADIPOQ, AKT2, PPARG\n启发式相关度：-0.24\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：ADIPOQ, AKT2, PPARG。\n该功能模块平均表达 1.10，标准差 0.08，平均异常/CNV 比例 0.06。\n该模块与预后方向的启发式相关度为 -0.24。\n- ADIPOQ: Unknown；关联方向：Unknown。\n- AKT2: Unknown；关联方向：Unknown。\n- PPARG: modulates lipid and glucose metabolism；关联方向：type 2 diabetes and obesity-related risk。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：COL1A1, FN1, MMP9\n启发式相关度：-0.24\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：COL1A1, FN1, MMP9。\n该功能模块平均表达 1.10，标准差 0.32，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.24。\n- COL1A1: Unknown；关联方向：Unknown。\n- FN1: Unknown；关联方向：Unknown。\n- MMP9: Unknown；关联方向：Unknown。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：EDN1, NOS3, VCAM1\n启发式相关度：-0.17\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：EDN1, NOS3, VCAM1。\n该功能模块平均表达 1.65，标准差 0.08，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.17。\n- EDN1: Unknown；关联方向：Unknown。\n- NOS3: supports endothelial nitric oxide bioavailability；关联方向：vascular dysfunction and hypertension。\n- VCAM1: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：GPX1, NFE2L2, NOX4\n启发式相关度：-0.18\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：GPX1, NFE2L2, NOX4。\n该功能模块平均表达 1.55，标准差 0.07，平均异常/CNV 比例 0.33。\n该模块与预后方向的启发式相关度为 -0.18。\n- GPX1: Unknown；关联方向：Unknown。\n- NFE2L2: coordinates oxidative stress responses；关联方向：oxidative injury in chronic disease。\n- NOX4: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：AGT, IL1B, TGFB2\n启发式相关度：-0.12\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：AGT, IL1B, TGFB2。\n该功能模块平均表达 1.98，标准差 0.08，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.12。\n- AGT: Unknown；关联方向：Unknown。\n- IL1B: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "CKD 场景；年龄 52 岁；BMI 32.3；SBP 143 mmHg；HbA1c 5.7%；eGFR 72；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高",
+    "survival_time": 43.88,
+    "prediction": 41.8416,
+    "reasoning_steps": [
+      "步骤1：识别 CKD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：CKD 场景；年龄 52 岁；BMI 32.3；SBP 143 mmHg；HbA1c 5.7%；eGFR 72；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 CKD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：CKD 场景；年龄 52 岁；BMI 32.3；SBP 143 mmHg；HbA1c 5.7%；eGFR 72；CRP 3.8；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P004",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CRP, CXCL8, TNF\n启发式相关度：-0.32\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CRP, CXCL8, TNF。\n该功能模块平均表达 1.56，标准差 0.14，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.32。\n- CRP: Unknown；关联方向：Unknown。\n- CXCL8: Unknown；关联方向：Unknown。\n- TNF: drives inflammatory burden and endothelial dysfunction；关联方向：atherosclerosis, diabetes, CKD。\n\n【Metabolic_Regulation】\n候选预后基因：GCK, IRS1, SLC2A4\n启发式相关度：-0.33\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：GCK, IRS1, SLC2A4。\n该功能模块平均表达 1.45，标准差 0.19，平均异常/CNV 比例 0.06。\n该模块与预后方向的启发式相关度为 -0.33。\n- GCK: Unknown；关联方向：Unknown。\n- IRS1: Unknown；关联方向：Unknown。\n- SLC2A4: Unknown；关联方向：Unknown。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：CTGF, FN1, TIMP1\n启发式相关度：-0.39\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：CTGF, FN1, TIMP1。\n该功能模块平均表达 1.01，标准差 0.31，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.39。\n- CTGF: Unknown；关联方向：Unknown。\n- FN1: Unknown；关联方向：Unknown。\n- TIMP1: Unknown；关联方向：Unknown。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：ICAM1, KDR, VCAM1\n启发式相关度：-0.28\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：ICAM1, KDR, VCAM1。\n该功能模块平均表达 1.84，标准差 0.09，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.28。\n- ICAM1: Unknown；关联方向：Unknown。\n- KDR: Unknown；关联方向：Unknown。\n- VCAM1: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：NFE2L2, NOX4, SOD2\n启发式相关度：-0.35\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：NFE2L2, NOX4, SOD2。\n该功能模块平均表达 1.33，标准差 0.14，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.35。\n- NFE2L2: coordinates oxidative stress responses；关联方向：oxidative injury in chronic disease。\n- NOX4: Unknown；关联方向：Unknown。\n- SOD2: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：CCL2, IL1B, TGFB2\n启发式相关度：-0.36\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：CCL2, IL1B, TGFB2。\n该功能模块平均表达 1.23，标准差 0.07，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.36。\n- CCL2: Unknown；关联方向：Unknown。\n- IL1B: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "CVD 场景；年龄 54 岁；BMI 26.7；SBP 160 mmHg；HbA1c 6.1%；eGFR 91；CRP 3.6；无吸烟史；共病 1 项；风险特征：高血压",
+    "survival_time": 51.04,
+    "prediction": 52.698,
+    "reasoning_steps": [
+      "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：CVD 场景；年龄 54 岁；BMI 26.7；SBP 160 mmHg；HbA1c 6.1%；eGFR 91；CRP 3.6；无吸烟史；共病 1 项；风险特征：高血压。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：CVD 场景；年龄 54 岁；BMI 26.7；SBP 160 mmHg；HbA1c 6.1%；eGFR 91；CRP 3.6；无吸烟史；共病 1 项；风险特征：高血压。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P005",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CRP, CXCL8, IL6\n启发式相关度：-0.26\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CRP, CXCL8, IL6。\n该功能模块平均表达 1.49，标准差 0.23，平均异常/CNV 比例 0.28。\n该模块与预后方向的启发式相关度为 -0.26。\n- CRP: Unknown；关联方向：Unknown。\n- CXCL8: Unknown；关联方向：Unknown。\n- IL6: promotes inflammation-related chronic disease progression；关联方向：cardiometabolic and renal inflammation。\n\n【Metabolic_Regulation】\n候选预后基因：GCK, IRS1, PPARG\n启发式相关度：-0.22\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：GCK, IRS1, PPARG。\n该功能模块平均表达 1.75，标准差 0.10，平均异常/CNV 比例 0.28。\n该模块与预后方向的启发式相关度为 -0.22。\n- GCK: Unknown；关联方向：Unknown。\n- IRS1: Unknown；关联方向：Unknown。\n- PPARG: modulates lipid and glucose metabolism；关联方向：type 2 diabetes and obesity-related risk。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：COL1A1, MMP9, TGFB1\n启发式相关度：-0.31\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：COL1A1, MMP9, TGFB1。\n该功能模块平均表达 1.11，标准差 0.11，平均异常/CNV 比例 0.06。\n该模块与预后方向的启发式相关度为 -0.31。\n- COL1A1: Unknown；关联方向：Unknown。\n- MMP9: Unknown；关联方向：Unknown。\n- TGFB1: promotes fibrosis and extracellular matrix remodeling；关联方向：renal fibrosis and cardiovascular remodeling。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：KDR, NOS3, VEGFA\n启发式相关度：-0.29\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：KDR, NOS3, VEGFA。\n该功能模块平均表达 1.27，标准差 0.15，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.29。\n- KDR: Unknown；关联方向：Unknown。\n- NOS3: supports endothelial nitric oxide bioavailability；关联方向：vascular dysfunction and hypertension。\n- VEGFA: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：CAT, NFE2L2, SOD2\n启发式相关度：-0.27\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：CAT, NFE2L2, SOD2。\n该功能模块平均表达 1.46，标准差 0.12，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.27。\n- CAT: Unknown；关联方向：Unknown。\n- NFE2L2: coordinates oxidative stress responses；关联方向：oxidative injury in chronic disease。\n- SOD2: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：AGT, CCL2, REN\n启发式相关度：-0.26\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：AGT, CCL2, REN。\n该功能模块平均表达 1.52，标准差 0.10，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.26。\n- AGT: Unknown；关联方向：Unknown。\n- CCL2: Unknown；关联方向：Unknown。\n- REN: Unknown；关联方向：Unknown。",
+    "clinical_report": "T2D 场景；年龄 70 岁；BMI 27.4；SBP 129 mmHg；HbA1c 6.9%；eGFR 96；CRP 1.6；无吸烟史；共病 2 项；风险特征：HbA1c 升高",
+    "survival_time": 47.55,
+    "prediction": 46.97,
+    "reasoning_steps": [
+      "步骤1：识别 T2D 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：T2D 场景；年龄 70 岁；BMI 27.4；SBP 129 mmHg；HbA1c 6.9%；eGFR 96；CRP 1.6；无吸烟史；共病 2 项；风险特征：HbA1c 升高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 T2D 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：T2D 场景；年龄 70 岁；BMI 27.4；SBP 129 mmHg；HbA1c 6.9%；eGFR 96；CRP 1.6；无吸烟史；共病 2 项；风险特征：HbA1c 升高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P006",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CXCL8, IL6, NFKB1\n启发式相关度：-0.37\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CXCL8, IL6, NFKB1。\n该功能模块平均表达 1.22，标准差 0.06，平均异常/CNV 比例 0.28。\n该模块与预后方向的启发式相关度为 -0.37。\n- CXCL8: Unknown；关联方向：Unknown。\n- IL6: promotes inflammation-related chronic disease progression；关联方向：cardiometabolic and renal inflammation。\n- NFKB1: Unknown；关联方向：Unknown。\n\n【Metabolic_Regulation】\n候选预后基因：IRS1, PPARG, SLC2A4\n启发式相关度：-0.35\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：IRS1, PPARG, SLC2A4。\n该功能模块平均表达 1.33，标准差 0.13，平均异常/CNV 比例 0.28。\n该模块与预后方向的启发式相关度为 -0.35。\n- IRS1: Unknown；关联方向：Unknown。\n- PPARG: modulates lipid and glucose metabolism；关联方向：type 2 diabetes and obesity-related risk。\n- SLC2A4: Unknown；关联方向：Unknown。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：FN1, TGFB1, TIMP1\n启发式相关度：-0.38\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：FN1, TGFB1, TIMP1。\n该功能模块平均表达 1.15，标准差 0.10，平均异常/CNV 比例 0.28。\n该模块与预后方向的启发式相关度为 -0.38。\n- FN1: Unknown；关联方向：Unknown。\n- TGFB1: promotes fibrosis and extracellular matrix remodeling；关联方向：renal fibrosis and cardiovascular remodeling。\n- TIMP1: Unknown；关联方向：Unknown。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：EDN1, KDR, VEGFA\n启发式相关度：-0.33\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：EDN1, KDR, VEGFA。\n该功能模块平均表达 1.52，标准差 0.10，平均异常/CNV 比例 0.28。\n该模块与预后方向的启发式相关度为 -0.33。\n- EDN1: Unknown；关联方向：Unknown。\n- KDR: Unknown；关联方向：Unknown。\n- VEGFA: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：HMOX1, NOX4, SOD2\n启发式相关度：-0.32\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：HMOX1, NOX4, SOD2。\n该功能模块平均表达 1.60，标准差 0.20，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.32。\n- HMOX1: Unknown；关联方向：Unknown。\n- NOX4: Unknown；关联方向：Unknown。\n- SOD2: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：AGT, REN, TGFB2\n启发式相关度：-0.27\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：AGT, REN, TGFB2。\n该功能模块平均表达 1.91，标准差 0.07，平均异常/CNV 比例 0.33。\n该模块与预后方向的启发式相关度为 -0.27。\n- AGT: Unknown；关联方向：Unknown。\n- REN: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "CKD 场景；年龄 59 岁；BMI 30.0；SBP 142 mmHg；HbA1c 5.2%；eGFR 69；CRP 0.2；无吸烟史；共病 4 项；风险特征：高血压、共病负担高",
+    "survival_time": 51.27,
+    "prediction": 49.210800000000006,
+    "reasoning_steps": [
+      "步骤1：识别 CKD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：CKD 场景；年龄 59 岁；BMI 30.0；SBP 142 mmHg；HbA1c 5.2%；eGFR 69；CRP 0.2；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 CKD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：CKD 场景；年龄 59 岁；BMI 30.0；SBP 142 mmHg；HbA1c 5.2%；eGFR 69；CRP 0.2；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P007",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CXCL8, NFKB1, TNF\n启发式相关度：-0.34\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CXCL8, NFKB1, TNF。\n该功能模块平均表达 1.51，标准差 0.06，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.34。\n- CXCL8: Unknown；关联方向：Unknown。\n- NFKB1: Unknown；关联方向：Unknown。\n- TNF: drives inflammatory burden and endothelial dysfunction；关联方向：atherosclerosis, diabetes, CKD。\n\n【Metabolic_Regulation】\n候选预后基因：ADIPOQ, GCK, SLC2A4\n启发式相关度：-0.34\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：ADIPOQ, GCK, SLC2A4。\n该功能模块平均表达 1.52，标准差 0.17，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.34。\n- ADIPOQ: Unknown；关联方向：Unknown。\n- GCK: Unknown；关联方向：Unknown。\n- SLC2A4: Unknown；关联方向：Unknown。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：FN1, MMP9, TGFB1\n启发式相关度：-0.40\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：FN1, MMP9, TGFB1。\n该功能模块平均表达 1.04，标准差 0.16，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.40。\n- FN1: Unknown；关联方向：Unknown。\n- MMP9: Unknown；关联方向：Unknown。\n- TGFB1: promotes fibrosis and extracellular matrix remodeling；关联方向：renal fibrosis and cardiovascular remodeling。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：EDN1, KDR, NOS3\n启发式相关度：-0.39\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：EDN1, KDR, NOS3。\n该功能模块平均表达 1.15，标准差 0.16，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.39。\n- EDN1: Unknown；关联方向：Unknown。\n- KDR: Unknown；关联方向：Unknown。\n- NOS3: supports endothelial nitric oxide bioavailability；关联方向：vascular dysfunction and hypertension。\n\n【Oxidative_Stress_Response】\n候选预后基因：GPX1, HMOX1, SOD2\n启发式相关度：-0.35\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：GPX1, HMOX1, SOD2。\n该功能模块平均表达 1.45，标准差 0.19，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.35。\n- GPX1: Unknown；关联方向：Unknown。\n- HMOX1: Unknown；关联方向：Unknown。\n- SOD2: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：IL1B, REN, TGFB2\n启发式相关度：-0.38\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：IL1B, REN, TGFB2。\n该功能模块平均表达 1.18，标准差 0.09，平均异常/CNV 比例 0.06。\n该模块与预后方向的启发式相关度为 -0.38。\n- IL1B: Unknown；关联方向：Unknown。\n- REN: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "CVD 场景；年龄 60 岁；BMI 24.5；SBP 124 mmHg；HbA1c 6.8%；eGFR 66；CRP 3.5；无吸烟史；共病 1 项；风险特征：HbA1c 升高",
+    "survival_time": 51.95,
+    "prediction": 51.9074,
+    "reasoning_steps": [
+      "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：CVD 场景；年龄 60 岁；BMI 24.5；SBP 124 mmHg；HbA1c 6.8%；eGFR 66；CRP 3.5；无吸烟史；共病 1 项；风险特征：HbA1c 升高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：CVD 场景；年龄 60 岁；BMI 24.5；SBP 124 mmHg；HbA1c 6.8%；eGFR 66；CRP 3.5；无吸烟史；共病 1 项；风险特征：HbA1c 升高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P008",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：IL6, NFKB1, STAT3\n启发式相关度：-0.28\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：IL6, NFKB1, STAT3。\n该功能模块平均表达 1.57，标准差 0.11，平均异常/CNV 比例 0.44。\n该模块与预后方向的启发式相关度为 -0.28。\n- IL6: promotes inflammation-related chronic disease progression；关联方向：cardiometabolic and renal inflammation。\n- NFKB1: Unknown；关联方向：Unknown。\n- STAT3: Unknown；关联方向：Unknown。\n\n【Metabolic_Regulation】\n候选预后基因：AKT2, PPARG, SLC2A4\n启发式相关度：-0.27\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：AKT2, PPARG, SLC2A4。\n该功能模块平均表达 1.69，标准差 0.19，平均异常/CNV 比例 0.33。\n该模块与预后方向的启发式相关度为 -0.27。\n- AKT2: Unknown；关联方向：Unknown。\n- PPARG: modulates lipid and glucose metabolism；关联方向：type 2 diabetes and obesity-related risk。\n- SLC2A4: Unknown；关联方向：Unknown。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：FN1, TGFB1, TIMP1\n启发式相关度：-0.38\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：FN1, TGFB1, TIMP1。\n该功能模块平均表达 0.83，标准差 0.11，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.38。\n- FN1: Unknown；关联方向：Unknown。\n- TGFB1: promotes fibrosis and extracellular matrix remodeling；关联方向：renal fibrosis and cardiovascular remodeling。\n- TIMP1: Unknown；关联方向：Unknown。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：ICAM1, VCAM1, VEGFA\n启发式相关度：-0.25\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：ICAM1, VCAM1, VEGFA。\n该功能模块平均表达 1.85，标准差 0.10，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.25。\n- ICAM1: Unknown；关联方向：Unknown。\n- VCAM1: Unknown；关联方向：Unknown。\n- VEGFA: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：CAT, HMOX1, NOX4\n启发式相关度：-0.27\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：CAT, HMOX1, NOX4。\n该功能模块平均表达 1.67，标准差 0.16，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.27。\n- CAT: Unknown；关联方向：Unknown。\n- HMOX1: Unknown；关联方向：Unknown。\n- NOX4: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：ACE, AGT, TGFB2\n启发式相关度：-0.27\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：ACE, AGT, TGFB2。\n该功能模块平均表达 1.69，标准差 0.29，平均异常/CNV 比例 0.28。\n该模块与预后方向的启发式相关度为 -0.27。\n- ACE: modulates renin-angiotensin activity；关联方向：hypertension, CKD and heart failure risk。\n- AGT: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "T2D 场景；年龄 53 岁；BMI 30.4；SBP 157 mmHg；HbA1c 7.2%；eGFR 98；CRP 3.6；无吸烟史；共病 2 项；风险特征：高血压、HbA1c 升高",
+    "survival_time": 49.32,
+    "prediction": 48.137,
+    "reasoning_steps": [
+      "步骤1：识别 T2D 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：T2D 场景；年龄 53 岁；BMI 30.4；SBP 157 mmHg；HbA1c 7.2%；eGFR 98；CRP 3.6；无吸烟史；共病 2 项；风险特征：高血压、HbA1c 升高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 T2D 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：T2D 场景；年龄 53 岁；BMI 30.4；SBP 157 mmHg；HbA1c 7.2%；eGFR 98；CRP 3.6；无吸烟史；共病 2 项；风险特征：高血压、HbA1c 升高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P009",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：IL6, NFKB1, TNF\n启发式相关度：-0.11\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：IL6, NFKB1, TNF。\n该功能模块平均表达 1.69，标准差 0.11，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.11。\n- IL6: promotes inflammation-related chronic disease progression；关联方向：cardiometabolic and renal inflammation。\n- NFKB1: Unknown；关联方向：Unknown。\n- TNF: drives inflammatory burden and endothelial dysfunction；关联方向：atherosclerosis, diabetes, CKD。\n\n【Metabolic_Regulation】\n候选预后基因：ADIPOQ, GCK, IRS1\n启发式相关度：-0.14\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：ADIPOQ, GCK, IRS1。\n该功能模块平均表达 1.45，标准差 0.12，平均异常/CNV 比例 0.39。\n该模块与预后方向的启发式相关度为 -0.14。\n- ADIPOQ: Unknown；关联方向：Unknown。\n- GCK: Unknown；关联方向：Unknown。\n- IRS1: Unknown；关联方向：Unknown。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：COL1A1, FN1, TIMP1\n启发式相关度：-0.17\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：COL1A1, FN1, TIMP1。\n该功能模块平均表达 1.29，标准差 0.10，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.17。\n- COL1A1: Unknown；关联方向：Unknown。\n- FN1: Unknown；关联方向：Unknown。\n- TIMP1: Unknown；关联方向：Unknown。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：KDR, NOS3, VEGFA\n启发式相关度：-0.14\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：KDR, NOS3, VEGFA。\n该功能模块平均表达 1.45，标准差 0.21，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.14。\n- KDR: Unknown；关联方向：Unknown。\n- NOS3: supports endothelial nitric oxide bioavailability；关联方向：vascular dysfunction and hypertension。\n- VEGFA: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：CAT, HMOX1, NFE2L2\n启发式相关度：-0.14\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：CAT, HMOX1, NFE2L2。\n该功能模块平均表达 1.45，标准差 0.19，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.14。\n- CAT: Unknown；关联方向：Unknown。\n- HMOX1: Unknown；关联方向：Unknown。\n- NFE2L2: coordinates oxidative stress responses；关联方向：oxidative injury in chronic disease。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：ACE, CCL2, TGFB2\n启发式相关度：-0.13\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：ACE, CCL2, TGFB2。\n该功能模块平均表达 1.55，标准差 0.08，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.13。\n- ACE: modulates renin-angiotensin activity；关联方向：hypertension, CKD and heart failure risk。\n- CCL2: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "CKD 场景；年龄 78 岁；BMI 28.9；SBP 147 mmHg；HbA1c 6.2%；eGFR 63；CRP 3.7；无吸烟史；共病 2 项；风险特征：高血压",
+    "survival_time": 41.33,
+    "prediction": 40.669799999999995,
+    "reasoning_steps": [
+      "步骤1：识别 CKD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：CKD 场景；年龄 78 岁；BMI 28.9；SBP 147 mmHg；HbA1c 6.2%；eGFR 63；CRP 3.7；无吸烟史；共病 2 项；风险特征：高血压。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 CKD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：CKD 场景；年龄 78 岁；BMI 28.9；SBP 147 mmHg；HbA1c 6.2%；eGFR 63；CRP 3.7；无吸烟史；共病 2 项；风险特征：高血压。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P010",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CRP, IL6, TNF\n启发式相关度：-0.41\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CRP, IL6, TNF。\n该功能模块平均表达 1.60，标准差 0.07，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.41。\n- CRP: Unknown；关联方向：Unknown。\n- IL6: promotes inflammation-related chronic disease progression；关联方向：cardiometabolic and renal inflammation。\n- TNF: drives inflammatory burden and endothelial dysfunction；关联方向：atherosclerosis, diabetes, CKD。\n\n【Metabolic_Regulation】\n候选预后基因：ADIPOQ, GCK, SLC2A4\n启发式相关度：-0.45\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：ADIPOQ, GCK, SLC2A4。\n该功能模块平均表达 1.25，标准差 0.14，平均异常/CNV 比例 0.28。\n该模块与预后方向的启发式相关度为 -0.45。\n- ADIPOQ: Unknown；关联方向：Unknown。\n- GCK: Unknown；关联方向：Unknown。\n- SLC2A4: Unknown；关联方向：Unknown。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：CTGF, FN1, TGFB1\n启发式相关度：-0.47\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：CTGF, FN1, TGFB1。\n该功能模块平均表达 1.10，标准差 0.15，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.47。\n- CTGF: Unknown；关联方向：Unknown。\n- FN1: Unknown；关联方向：Unknown。\n- TGFB1: promotes fibrosis and extracellular matrix remodeling；关联方向：renal fibrosis and cardiovascular remodeling。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：EDN1, ICAM1, KDR\n启发式相关度：-0.41\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：EDN1, ICAM1, KDR。\n该功能模块平均表达 1.65，标准差 0.17，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.41。\n- EDN1: Unknown；关联方向：Unknown。\n- ICAM1: Unknown；关联方向：Unknown。\n- KDR: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：CAT, NOX4, SOD2\n启发式相关度：-0.43\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：CAT, NOX4, SOD2。\n该功能模块平均表达 1.49，标准差 0.11，平均异常/CNV 比例 0.06。\n该模块与预后方向的启发式相关度为 -0.43。\n- CAT: Unknown；关联方向：Unknown。\n- NOX4: Unknown；关联方向：Unknown。\n- SOD2: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：ACE, IL1B, REN\n启发式相关度：-0.34\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：ACE, IL1B, REN。\n该功能模块平均表达 2.17，标准差 0.20，平均异常/CNV 比例 0.00。\n该模块与预后方向的启发式相关度为 -0.34。\n- ACE: modulates renin-angiotensin activity；关联方向：hypertension, CKD and heart failure risk。\n- IL1B: Unknown；关联方向：Unknown。\n- REN: Unknown；关联方向：Unknown。",
+    "clinical_report": "CVD 场景；年龄 52 岁；BMI 26.9；SBP 140 mmHg；HbA1c 4.1%；eGFR 90；CRP 4.2；无吸烟史；共病 4 项；风险特征：高血压、共病负担高",
+    "survival_time": 56.48,
+    "prediction": 54.535,
+    "reasoning_steps": [
+      "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：CVD 场景；年龄 52 岁；BMI 26.9；SBP 140 mmHg；HbA1c 4.1%；eGFR 90；CRP 4.2；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 CVD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：CVD 场景；年龄 52 岁；BMI 26.9；SBP 140 mmHg；HbA1c 4.1%；eGFR 90；CRP 4.2；无吸烟史；共病 4 项；风险特征：高血压、共病负担高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P011",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CRP, IL6, STAT3\n启发式相关度：-0.20\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CRP, IL6, STAT3。\n该功能模块平均表达 1.54，标准差 0.21，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.20。\n- CRP: Unknown；关联方向：Unknown。\n- IL6: promotes inflammation-related chronic disease progression；关联方向：cardiometabolic and renal inflammation。\n- STAT3: Unknown；关联方向：Unknown。\n\n【Metabolic_Regulation】\n候选预后基因：ADIPOQ, IRS1, SLC2A4\n启发式相关度：-0.16\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：ADIPOQ, IRS1, SLC2A4。\n该功能模块平均表达 1.76，标准差 0.10，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.16。\n- ADIPOQ: Unknown；关联方向：Unknown。\n- IRS1: Unknown；关联方向：Unknown。\n- SLC2A4: Unknown；关联方向：Unknown。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：COL1A1, TGFB1, TIMP1\n启发式相关度：-0.29\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：COL1A1, TGFB1, TIMP1。\n该功能模块平均表达 0.88，标准差 0.12，平均异常/CNV 比例 0.17。\n该模块与预后方向的启发式相关度为 -0.29。\n- COL1A1: Unknown；关联方向：Unknown。\n- TGFB1: promotes fibrosis and extracellular matrix remodeling；关联方向：renal fibrosis and cardiovascular remodeling。\n- TIMP1: Unknown；关联方向：Unknown。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：EDN1, VCAM1, VEGFA\n启发式相关度：-0.22\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：EDN1, VCAM1, VEGFA。\n该功能模块平均表达 1.40，标准差 0.20，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.22。\n- EDN1: Unknown；关联方向：Unknown。\n- VCAM1: Unknown；关联方向：Unknown。\n- VEGFA: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：CAT, GPX1, SOD2\n启发式相关度：-0.26\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：CAT, GPX1, SOD2。\n该功能模块平均表达 1.07，标准差 0.14，平均异常/CNV 比例 0.33。\n该模块与预后方向的启发式相关度为 -0.26。\n- CAT: Unknown；关联方向：Unknown。\n- GPX1: Unknown；关联方向：Unknown。\n- SOD2: Unknown；关联方向：Unknown。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：AGT, CCL2, IL1B\n启发式相关度：-0.21\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：AGT, CCL2, IL1B。\n该功能模块平均表达 1.47，标准差 0.22，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.21。\n- AGT: Unknown；关联方向：Unknown。\n- CCL2: Unknown；关联方向：Unknown。\n- IL1B: Unknown；关联方向：Unknown。",
+    "clinical_report": "T2D 场景；年龄 65 岁；BMI 25.4；SBP 116 mmHg；HbA1c 7.4%；eGFR 101；CRP 2.0；无吸烟史；共病 2 项；风险特征：HbA1c 升高",
+    "survival_time": 44.62,
+    "prediction": 43.335,
+    "reasoning_steps": [
+      "步骤1：识别 T2D 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：T2D 场景；年龄 65 岁；BMI 25.4；SBP 116 mmHg；HbA1c 7.4%；eGFR 101；CRP 2.0；无吸烟史；共病 2 项；风险特征：HbA1c 升高。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 T2D 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：T2D 场景；年龄 65 岁；BMI 25.4；SBP 116 mmHg；HbA1c 7.4%；eGFR 101；CRP 2.0；无吸烟史；共病 2 项；风险特征：HbA1c 升高。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  },
+  {
+    "patient_id": "P012",
+    "genomic_report": "【Inflammation_and_Immune_Signaling】\n候选预后基因：CRP, IL6, STAT3\n启发式相关度：-0.34\n置信度：0.95\n[Inflammation_and_Immune_Signaling] 共识别 3 个候选预后基因：CRP, IL6, STAT3。\n该功能模块平均表达 1.46，标准差 0.19，平均异常/CNV 比例 0.28。\n该模块与预后方向的启发式相关度为 -0.34。\n- CRP: Unknown；关联方向：Unknown。\n- IL6: promotes inflammation-related chronic disease progression；关联方向：cardiometabolic and renal inflammation。\n- STAT3: Unknown；关联方向：Unknown。\n\n【Metabolic_Regulation】\n候选预后基因：ADIPOQ, GCK, SLC2A4\n启发式相关度：-0.35\n置信度：0.95\n[Metabolic_Regulation] 共识别 3 个候选预后基因：ADIPOQ, GCK, SLC2A4。\n该功能模块平均表达 1.38，标准差 0.14，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.35。\n- ADIPOQ: Unknown；关联方向：Unknown。\n- GCK: Unknown；关联方向：Unknown。\n- SLC2A4: Unknown；关联方向：Unknown。\n\n【Fibrosis_and_Tissue_Remodeling】\n候选预后基因：CTGF, FN1, TGFB1\n启发式相关度：-0.23\n置信度：0.95\n[Fibrosis_and_Tissue_Remodeling] 共识别 3 个候选预后基因：CTGF, FN1, TGFB1。\n该功能模块平均表达 2.24，标准差 0.12，平均异常/CNV 比例 0.11。\n该模块与预后方向的启发式相关度为 -0.23。\n- CTGF: Unknown；关联方向：Unknown。\n- FN1: Unknown；关联方向：Unknown。\n- TGFB1: promotes fibrosis and extracellular matrix remodeling；关联方向：renal fibrosis and cardiovascular remodeling。\n\n【Endothelial_and_Vascular_Function】\n候选预后基因：ICAM1, NOS3, VEGFA\n启发式相关度：-0.31\n置信度：0.95\n[Endothelial_and_Vascular_Function] 共识别 3 个候选预后基因：ICAM1, NOS3, VEGFA。\n该功能模块平均表达 1.72，标准差 0.17，平均异常/CNV 比例 0.06。\n该模块与预后方向的启发式相关度为 -0.31。\n- ICAM1: Unknown；关联方向：Unknown。\n- NOS3: supports endothelial nitric oxide bioavailability；关联方向：vascular dysfunction and hypertension。\n- VEGFA: Unknown；关联方向：Unknown。\n\n【Oxidative_Stress_Response】\n候选预后基因：GPX1, HMOX1, NFE2L2\n启发式相关度：-0.37\n置信度：0.95\n[Oxidative_Stress_Response] 共识别 3 个候选预后基因：GPX1, HMOX1, NFE2L2。\n该功能模块平均表达 1.26，标准差 0.12，平均异常/CNV 比例 0.22。\n该模块与预后方向的启发式相关度为 -0.37。\n- GPX1: Unknown；关联方向：Unknown。\n- HMOX1: Unknown；关联方向：Unknown。\n- NFE2L2: coordinates oxidative stress responses；关联方向：oxidative injury in chronic disease。\n\n【Neurohormonal_and_Cytokine_Axis】\n候选预后基因：ACE, REN, TGFB2\n启发式相关度：-0.36\n置信度：0.95\n[Neurohormonal_and_Cytokine_Axis] 共识别 3 个候选预后基因：ACE, REN, TGFB2。\n该功能模块平均表达 1.33，标准差 0.07，平均异常/CNV 比例 0.28。\n该模块与预后方向的启发式相关度为 -0.36。\n- ACE: modulates renin-angiotensin activity；关联方向：hypertension, CKD and heart failure risk。\n- REN: Unknown；关联方向：Unknown。\n- TGFB2: Unknown；关联方向：Unknown。",
+    "clinical_report": "CKD 场景；年龄 70 岁；BMI 19.4；SBP 146 mmHg；HbA1c 4.9%；eGFR 44；CRP 1.8；无吸烟史；共病 1 项；风险特征：高血压、eGFR 下降",
+    "survival_time": 51.57,
+    "prediction": 51.1284,
+    "reasoning_steps": [
+      "步骤1：识别 CKD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。",
+      "步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。",
+      "步骤3：整合临床表型证据：CKD 场景；年龄 70 岁；BMI 19.4；SBP 146 mmHg；HbA1c 4.9%；eGFR 44；CRP 1.8；无吸烟史；共病 1 项；风险特征：高血压、eGFR 下降。",
+      "步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。",
+      "步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。",
+      "步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+    ],
+    "confidence": 0.85,
+    "critique": "批判性复核：当前推理依赖模拟队列与启发式规则，应在真实慢性病队列中验证基因模块、临床表型与结局定义的一致性。",
+    "optimized_reasoning": "步骤1：识别 CKD 场景下的关键遗传模块，优先关注炎症、代谢与纤维化相关信号。\n步骤2：综合基因报告中的异常模式：【Inflammation_and_Immune_Signaling】。\n步骤3：整合临床表型证据：CKD 场景；年龄 70 岁；BMI 19.4；SBP 146 mmHg；HbA1c 4.9%；eGFR 44；CRP 1.8；无吸烟史；共病 1 项；风险特征：高血压、eGFR 下降。\n步骤4：将基因-表型一致性映射到预后风险分层，并估计月级生存时间。\n步骤5：标记不确定性来源，包括模拟数据噪声、跨病种异质性与知识库先验。\n步骤6：对跨病种迁移保持谨慎，后续需在单病种子集中做敏感性分析。"
+  }
+]

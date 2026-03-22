@@ -1,0 +1,63 @@
+{
+  "data_path": "data/simulated",
+  "output_path": "output",
+  "model_name": "mock-llm",
+  "case_database_path": "output/case_database.json",
+  "cot_storage_path": "output/cot_storage.json",
+  "max_similar_cases": 5,
+  "confidence_threshold": 0.65,
+  "gene_categories": {
+    "Inflammation_and_Immune_Signaling": ["IL6", "TNF", "CRP", "NFKB1", "STAT3", "CXCL8"],
+    "Metabolic_Regulation": ["PPARG", "SLC2A4", "IRS1", "GCK", "AKT2", "ADIPOQ"],
+    "Fibrosis_and_Tissue_Remodeling": ["TGFB1", "COL1A1", "MMP9", "TIMP1", "FN1", "CTGF"],
+    "Endothelial_and_Vascular_Function": ["NOS3", "VEGFA", "KDR", "EDN1", "VCAM1", "ICAM1"],
+    "Oxidative_Stress_Response": ["SOD2", "CAT", "GPX1", "NFE2L2", "HMOX1", "NOX4"],
+    "Neurohormonal_and_Cytokine_Axis": ["ACE", "AGT", "REN", "IL1B", "CCL2", "TGFB2"]
+  },
+  "clinical_attributes": [
+    "年龄分层",
+    "性别",
+    "BMI",
+    "收缩压",
+    "舒张压",
+    "糖化血红蛋白",
+    "eGFR",
+    "CRP",
+    "吸烟史",
+    "共病数量",
+    "疾病分组",
+    "既往慢性病史"
+  ],
+  "risk_levels": {
+    "high_risk": {
+      "interval": [0, 12],
+      "description": "高风险：0-12个月"
+    },
+    "high_medium_risk": {
+      "interval": [12, 24],
+      "description": "高中风险：12-24个月"
+    },
+    "low_medium_risk": {
+      "interval": [24, 36],
+      "description": "低中风险：24-36个月"
+    },
+    "low_risk": {
+      "interval": [36, 72],
+      "description": "低风险：36-72个月"
+    }
+  },
+  "analysis": {
+    "max_genes_per_category": 3,
+    "selection_strategy": "knowledge_plus_statistics"
+  },
+  "simulation": {
+    "n_patients": 180,
+    "random_state": 42,
+    "disease_groups": ["CVD", "T2D", "CKD"]
+  },
+  "llm": {
+    "enabled": false,
+    "provider": "optional",
+    "model": "mock-llm"
+  }
+}
