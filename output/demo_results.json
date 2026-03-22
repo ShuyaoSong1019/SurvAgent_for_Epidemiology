@@ -1,0 +1,7 @@
+{
+  "patient_id": "P001",
+  "predicted_survival": 43.40871097636037,
+  "risk_level": "low_risk",
+  "confidence": 0.95,
+  "timestamp": "2026-03-20T22:34:30.509763"
+}

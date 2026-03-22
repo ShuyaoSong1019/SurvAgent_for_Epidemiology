@@ -1,0 +1,50 @@
+{
+  "Inflammation_and_Immune_Signaling": [
+    "IL6",
+    "TNF",
+    "CRP",
+    "NFKB1",
+    "STAT3",
+    "CXCL8"
+  ],
+  "Metabolic_Regulation": [
+    "PPARG",
+    "SLC2A4",
+    "IRS1",
+    "GCK",
+    "AKT2",
+    "ADIPOQ"
+  ],
+  "Fibrosis_and_Tissue_Remodeling": [
+    "TGFB1",
+    "COL1A1",
+    "MMP9",
+    "TIMP1",
+    "FN1",
+    "CTGF"
+  ],
+  "Endothelial_and_Vascular_Function": [
+    "NOS3",
+    "VEGFA",
+    "KDR",
+    "EDN1",
+    "VCAM1",
+    "ICAM1"
+  ],
+  "Oxidative_Stress_Response": [
+    "SOD2",
+    "CAT",
+    "GPX1",
+    "NFE2L2",
+    "HMOX1",
+    "NOX4"
+  ],
+  "Neurohormonal_and_Cytokine_Axis": [
+    "ACE",
+    "AGT",
+    "REN",
+    "IL1B",
+    "CCL2",
+    "TGFB2"
+  ]
+}
